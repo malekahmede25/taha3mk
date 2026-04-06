@@ -1,0 +1,42 @@
+body{
+background-color: peachpuff;
+font-family: 'Times New Roman', Times, serif;
+ 
+}
+nav ul{
+    background-color: sandybrown;
+    border-color: blanchedalmond;
+    border-style: double;
+    border-width: 2px;
+    padding: 10px;
+    border-radius: 10px;
+}
+nav ul li {
+    display: inline;
+    margin-left: 10px;
+    margin-right: 10px;
+    color: papayawhip;
+
+}
+nav ul li a{
+    color: brown;
+    text-decoration: none;
+}
+img{
+    border-radius: 10px;
+}
+
+table,
+th,
+td {
+    border: 1px solid honeydew;
+    border-collapse: collapse;
+}
+tr {
+    background-color: rgb(245, 229, 60);
+}
+th,
+td {
+    padding: 10px;
+    text-align: left;
+}
